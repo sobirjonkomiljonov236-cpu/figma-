@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #2f5f5a;
+    font-family: Arial, sans-serif;
+}
+
+/* Sarlavha */
+.title {
+    width: fit-content;
+    margin: 30px auto;
+    padding: 10px 30px;
+    background-color: #3b0f0f;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Tashqi qizil ramka */
+.outer {
+    width: 80%;
+    margin: 0 auto;
+    padding: 30px;
+    border: 6px solid red;
+    background-color: black;
+}
+
+/* Ichki yashil bloklar */
+.box {
+    background-color: #28f0c4;
+    padding: 20px;
+    margin-bottom: 30px;
+    color: black;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.box:last-child {
+    margin-bottom: 0;
+}
